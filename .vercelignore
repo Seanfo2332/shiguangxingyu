@@ -1,0 +1,8 @@
+tests/
+docs/
+scripts/setup_login_security.py
+scripts/setup-login-security.cmd
+__pycache__/
+.env
+.env.*
+*.stackdump

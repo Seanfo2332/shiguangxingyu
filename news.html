@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最新动态 | 星域集团 Zocco Group</title>
+<meta name="description" content="星域集团 Zocco Group 的最新动态。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="news.css?v=1">
+</head>
+<body>
+
+<header class="nav">
+  <a href="index.html" class="nav-brand"><img src="img/logo-white.png" alt="星域集团首页"></a>
+  <nav class="nav-links" aria-label="主导航">
+    <a href="index.html">首页</a>
+    <a href="news.html" aria-current="page">动态</a>
+    <a href="index.html#contact">联络</a>
+  </nav>
+</header>
+
+<main class="container">
+  <header class="page-head">
+    <p class="label">NEWS · 星域动态</p>
+    <h1>最新动态</h1>
+  </header>
+  <div class="news-list" data-news-list></div>
+  <noscript><p class="an-message">请开启 JavaScript 查看动态。</p></noscript>
+</main>
+
+<footer class="footer">
+  <span class="footer-brand">星域集团</span>
+  <span>&copy; <span data-year></span> 星域集团 Zocco Group &middot; MYEK Sdn Bhd &middot; Kuala Lumpur</span>
+</footer>
+
+<script>document.querySelector("[data-year]").textContent = new Date().getFullYear();</script>
+<script src="news-published.js"></script>
+<script src="news-config.js?v=2"></script>
+<script src="admin-news.js?v=2"></script>
+</body>
+</html>

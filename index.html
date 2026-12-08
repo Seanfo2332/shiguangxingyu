@@ -1109,6 +1109,7 @@ button { font-family: inherit; cursor: pointer; }
     <a href="#about" class="nav-link">关于</a>
     <a href="#ecosystem" class="nav-link">生态</a>
     <a href="#events" class="nav-link">活动</a>
+    <a href="news.html" class="nav-link">动态</a>
     <a href="#contact" class="nav-link">联络</a>
   </div>
   <a href="#contact" class="nav-cta">加入我们</a>
@@ -1419,10 +1420,11 @@ button { font-family: inherit; cursor: pointer; }
         <a href="https://linktr.ee/zocco_group" target="_blank" rel="noopener" class="footer-link">Linktree</a>
         <a class="footer-link">TikTok</a>
       </div>
-      <span class="footer-copy">&copy; 2026 星域集团 Zocco Group &middot; MYEK Sdn Bhd &middot; Kuala Lumpur</span>
+      <span class="footer-copy">&copy; <span data-year></span> 星域集团 Zocco Group &middot; MYEK Sdn Bhd &middot; Kuala Lumpur</span>
     </div>
   </div>
 </footer>
+<script>document.querySelector("[data-year]").textContent = new Date().getFullYear();</script>
 
 <!-- ═══════════ JAVASCRIPT ═══════════ -->
 <script>
